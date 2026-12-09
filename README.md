@@ -1,6 +1,6 @@
 # Yapay Zekâ Destekli Ağ Anomali ve Tehdit Tespit Sistemi //
 AI-Powered Network Anomaly Detection and LLM-Assisted Security Event Analysis — Research Proposal
-# Yapay Zekâ Destekli Ağ Anomali ve Tehdit Tespit Sistemi //
+
 
 
 
