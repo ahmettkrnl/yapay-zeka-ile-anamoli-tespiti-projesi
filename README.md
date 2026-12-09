@@ -1,11 +1,11 @@
-# sayzek-konu-25-
+# Yapay Zekâ Destekli Ağ Anomali ve Tehdit Tespit Sistemi //
 AI-Powered Network Anomaly Detection and LLM-Assisted Security Event Analysis — Research Proposal
 # Yapay Zekâ Destekli Ağ Anomali ve Tehdit Tespit Sistemi //
 
-SAYZEK 2026–2027 | Başvuru
+
 
 ## Durum:
-Araştırma ve tasarım aşamasındadır. Yazılım geliştirme ve deneysel çalışmalar henüz başlamamıştır.
+Araştırma ve tasarım aşamasındadır. Yazılım geliştirme ve deneysel çalışmalar henüz başlamış olup kabul halinde sunulacaktır.
 
 ## Proje Amacı:
 Ağ trafiği ve sistem loglarında anomali tespiti, denetimli ve denetimsiz modellerin karşılaştırılması ve LLM destekli kanıta dayalı Türkçe olay değerlendirmesi geliştirmek.
